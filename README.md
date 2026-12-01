@@ -12,6 +12,8 @@
 
 *O hospital pede, a fila guarda, os consumidores emitem a guia de transporte.*
 
+### [▶️ Assistir ao vídeo da demonstração](https://youtu.be/f0pOI9-ot9s)
+
 </div>
 
 ---
@@ -124,6 +126,8 @@ python ver_dlq.py             # depois de ~45 s: a inválida está na DLQ
 </details>
 
 ## 📸 Evidências
+
+🎬 **Vídeo (gravação de tela, 83 s):** https://youtu.be/f0pOI9-ot9s. Mostra a fila no ar, os dois consumidores dividindo as guias e a mensagem inválida voltando a cada 15 s.
 
 ### 1. ElasticMQ no ar
 ![ElasticMQ rodando](evidencias/01_elasticmq_no_ar.png)
